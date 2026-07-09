@@ -1,2 +1,3 @@
 Python Fundamentals Refresher
 
+mostly skipped.
