@@ -1,0 +1,36 @@
+Network programming: Building applications that can communicate over a network, such as internet.
+
+To interact over a network, devices use "protocols", standardized sets of rules for communication.
+
+Python's socket module provides a way to create network connections.
+A socket is essential an endpoint for communication.
+
+Basic terminology:
+-> IP Address: A unique identifier for a device on a network
+-> Port: A numerical label used to identify a specific process on a host
+-> TCP/IP: The fundamental protocols for communication over the internet. TCP (Transmission Control Protocol) ensures reliable data delivery, while IP (Internet Protocol) handles packet routing.
+-> UDP: User Datagram Protocol, a connectionless protocol for faster but less reliable data transfer.
+
+Client-Server Model:
+Most network applications follow a client-server model. A client requests services from a server.
+
+
+NOTE: Network operations can fail due to various reasons. Implement robust error handling.
+
+NOTE: Concurrency: Handling multiple connections efficiently requires careful consideration of concurrency models (e.g., threading, multiprocessing, asyncio).
+
+NOTE: Security: Protect against vulnerabilities like denial-of-service attacks, unauthorized access, and data breaches.
+
+- The flow of data over a network:
+. Once a connection is established, the next step is exchange of data
+. The data must be encoded into a suitable format, then transmitted
+. The decoded at the receiving end
+
+- Suitable formats for transmission:
+-> Text-based formats: ASCII, UTF-8, JSON
+-> Binary formats: Protocol buffers, MessagePack
+
+
+- To ensure data integrity (illegal change of data), error detection and correction mechanisms are often employed.
+
+- Choosing the right protocol depends on the application's requirements.
