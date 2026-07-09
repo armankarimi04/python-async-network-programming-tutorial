@@ -1,0 +1,13 @@
+.venv
+venv
+.vscode
+__pycache__
+*.pyc
+*.pyo
+*.pt
+*.db
+*.sqlite3
+env
+media
+uploads
+.idea

@@ -1,0 +1,16 @@
+Asynchronous Network Programming
+
+Synchronous programming -> tasks are executed sequentially.
+
+Asynchronous programming -> multiple tasks are run concurrently without blocking the main thread.
+Using event loops -> handles IO operations, and schedules tasks for execution when data is available.
+
+asyncio library:
+provides a framework for aynchronous programming.
+manages an event loop that orchestrates the execution of coroutines.
+Coroutines are functions that can suspend their execution.
+
+Why synchronous programming falls short?
+The traditional approach involves blocking the execution of a program until a network (for example) completes.
+This can lead to bottlenecks.
+
