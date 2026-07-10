@@ -1,0 +1,22 @@
+Asyncio library provides powerful mechanisms for writing concurrent code using async/await syntax.
+Saving us from resorting to traditional threading or multiprocessing.
+
+- Core Concepts:
+    ● Event Loop: The heart of asyncio, it manages the execution of coroutines.
+    ● Coroutine: A special type of function that can suspend and resume its execution.
+    ● Task: A coroutine wrapped in a task object for scheduling and management.
+    ● Future: Represents the result of an asynchronous operation
+
+Tasks and Coroutines are the heart of asynchronous operation.
+
+A coroutine is a special type of function that can suspend its execution and later resume from where it left off.
+This allows multiple coroutines to be interleaved by the event loop, creating the illusion of concurrency.
+
+- The async def keyword defines a coroutine function,
+- the await keyword is used to yield control back to the event loop until the asynchronous task is complete.
+
+- A Task is a wrapper around a coroutine, that the event loop can schedule and manage.
+
+- Event Loop: maintains a queue of tasks ready to run. 
+It continuously iterates, taking the next task from the queue and executing it until it yields control back to the event loop.
+Allowing other tasks to run, while a task is waiting for I/O operation or other asynchronous event.
