@@ -1,0 +1,5 @@
+The async and await Keywords:
+● async def: Defines an asynchronous function (coroutine).
+● await: Suspends the execution of a coroutine until the awaited asynchronous operation completes.
+
+
