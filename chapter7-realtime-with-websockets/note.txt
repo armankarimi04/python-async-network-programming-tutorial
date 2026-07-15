@@ -1,0 +1,4 @@
+Websocket establishes a persistant connection between a client and server.
+Unlike HTTP, where request and response are discrete.
+
+> pip install websockets
