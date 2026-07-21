@@ -1,0 +1,5 @@
+- unit tests: tests for individual units and components.
+- integration tests: tests to see if working units can work together.
+- end-to-end tests: tests that simulate real-world user interactions and scenarios, testing the entire application flow, network operations and interactions, database operations and ...
+
+> pip install selenium

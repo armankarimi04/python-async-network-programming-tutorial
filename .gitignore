@@ -11,3 +11,4 @@ env
 media
 uploads
 .idea
+.pytest_cache
