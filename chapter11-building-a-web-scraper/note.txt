@@ -1,0 +1,7 @@
+In this chapter we'll build a basic web scraper and optimize its performance.
+
+Core components:
+    - asyncio: For asynchronous programming
+    - aiohttp: For making asynchronous http requests
+    - BeautifulSoup for parsing HTML content
+
