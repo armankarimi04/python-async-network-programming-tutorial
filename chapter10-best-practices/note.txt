@@ -1,0 +1,2 @@
+For E2E tests, explore options like: Selenium, Playwright, Cypress
+
